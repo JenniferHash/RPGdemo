@@ -37,6 +37,21 @@ character.position.y = 1;
 character.castShadow = true;
 scene.add(character);
 
+// Add two additional boxes with different colors
+const box1Geometry = new THREE.BoxGeometry(1.5, 1.5, 1.5);
+const box1Material = new THREE.MeshLambertMaterial({ color: 0xff4444 });
+const box1 = new THREE.Mesh(box1Geometry, box1Material);
+box1.position.set(-5, 0.75, -3);
+box1.castShadow = true;
+scene.add(box1);
+
+const box2Geometry = new THREE.BoxGeometry(1.2, 1.8, 1.2);
+const box2Material = new THREE.MeshLambertMaterial({ color: 0x44ff44 });
+const box2 = new THREE.Mesh(box2Geometry, box2Material);
+box2.position.set(4, 0.9, 2);
+box2.castShadow = true;
+scene.add(box2);
+
 // Set camera position
 camera.position.set(0, 5, 10);
 camera.lookAt(0, 0, 0);
